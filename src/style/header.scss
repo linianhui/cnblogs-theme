@@ -1,5 +1,5 @@
 #header {
-    border-bottom: 1px solid #0681ba;
+    border-bottom: 1px solid $line;
     text-align: right;
 }
 
@@ -8,14 +8,15 @@
         font-size: 32px
     }
     .subtitle {
-        color: #999;
+        color: $ink-secondary;
         font-size: 12px;
-        margin: 6px 0;
+        margin: 6px 0 0;
     }
 }
 
 #navigator {
     position: relative;
+    padding: 10px 0;
     text-align: right;
     #navList {
         position: relative;
@@ -28,7 +29,7 @@
         a{
             font-size: 18px;
             display: inline-block;
-            margin: 4px 0 4px 1em;
+            margin: 0 0 0 24px;
         }
     }
 }
@@ -39,7 +40,7 @@
         display: inline-block;
         left: 0;
         bottom: 6px;
-        color: #999;
+        color: $ink-secondary;
         font-size: 12px;
         font-style: italic;
     }

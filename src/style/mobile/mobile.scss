@@ -1,3 +1,5 @@
+@import "../variables";
+
 body{
     margin-left: 0 !important;
 }
@@ -6,10 +8,13 @@ body{
     .blogStats {
         top: 40px;
     }
+    #navList li a {
+        margin-left: 14px;
+    }
 }
 
 #home{
-    margin: 18px 18px 54px 18px;
+    margin: 24px 16px 64px;
     overflow-x: hidden;
 }
 
@@ -23,6 +28,7 @@ body{
 }
 .forFlow{
     padding: 0;
+    border-radius: 0;
     box-shadow: unset;
 }
 
@@ -45,7 +51,8 @@ body{
 .lnh-toc{
     top: unset;
     left: 0;
-    bottom: 44px;
+    bottom: 64px;
+    border-radius: 0 $radius-lg 0 0;
 }
 
 .lnh-toolbar{
@@ -54,9 +61,12 @@ body{
     bottom: 0;
     display: flex;
     justify-content: space-between;
-    box-shadow: 0 0 4px #ccc;
+    border-top: 1px solid $line;
+    border-radius: 0;
+    background-color: rgba(255, 255, 255, 0.94);
+    box-shadow: none;
     a{
         display: inline-block;
-        margin: 10px 18px;
+        margin: 12px 20px;
    }
 }

@@ -1,3 +1,5 @@
+@import "variables";
+
 h1,
 h2,
 h3,
@@ -18,11 +20,11 @@ a {
 a:active,
 a:link,
 a:visited {
-    color: #0681ba
+    color: $accent
 }
 
 a:hover {
-    color: #f60
+    color: $accent-hover
 }
 
 a img {
@@ -36,7 +38,7 @@ th,
 thead,
 tr {
     border-collapse: collapse;
-    border: 1px solid #ebeef5
+    border: 1px solid $line
 }
 
 table {
@@ -49,7 +51,8 @@ body {
     padding: 0;
     height: 100%;
     line-height: 1.5;
-    background-color: #FFF;
+    background-color: $bg;
+    color: $ink;
 }
 
 @import "_layout.scss";

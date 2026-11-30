@@ -1,9 +1,10 @@
 #green_channel {
     position: relative;
     display: inline-block;
-    padding: 8px;
+    padding: 8px 12px;
     margin-top: 12px;
-    border: 1px dashed #999;
+    border: 1px dashed $line;
+    border-radius: $radius;
     width: unset;
 }
 
@@ -13,27 +14,29 @@
 #green_channel_follow {
     display: inline-block;
     vertical-align: middle;
-    color: #fff;
+    color: $bg;
     padding: 6px 0;
+    border-radius: $radius-sm;
     width: 5em;
     text-align: center;
     margin-right: 12px
 }
 
 #green_channel_digg {
-    background-color: #2daebf
+    background-color: $accent
 }
 
 #green_channel_follow {
-    background-color: #e33100
+    background-color: $code-ink
 }
 
 #green_channel_favorite {
-    background-color: #ffb515
+    background-color: $mark-bg;
+    color: $ink
 }
 
 #green_channel_contact {
-    background-color: #555
+    background-color: $ink-soft
 }
 
 #green_channel_wechat,

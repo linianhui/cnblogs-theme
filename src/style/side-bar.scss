@@ -7,7 +7,7 @@
 }
 
 .catListTitle {
-    color: #999;
+    color: $ink-secondary;
     margin-bottom: 8px;
     font-weight: normal;
     span {
@@ -38,5 +38,5 @@
 .recent_comment_author {
     font-size: 12px;
     text-align: right;
-    color: #999
+    color: $ink-secondary
 }

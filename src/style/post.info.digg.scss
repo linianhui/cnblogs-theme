@@ -6,8 +6,9 @@
     width: unset;
     margin: 0;
     padding: 12px;
-    background-color: #fff;
-    box-shadow: 0 0 2px #ccc;
+    border-radius: $radius-lg;
+    background-color: $bg;
+    box-shadow: $shadow-img;
     text-align: center;
     z-index: 1000;
 }
@@ -20,7 +21,7 @@
     padding: 0;
     display: inline-block;
     background: unset;
-    color: #f60;
+    color: $accent;
     width: 64px;
     height: 36px;
     vertical-align: text-bottom;
@@ -44,14 +45,14 @@
         font-style: italic;
     }
     .diggnum {
-        color: #ea4335;
+        color: $code-ink;
     }
     .burynum {
-        color: #999;
+        color: $ink-secondary;
     }
     &:hover {
         font-size: 36px;
-        color: #f66;
+        color: $accent-hover;
     }
 }
 

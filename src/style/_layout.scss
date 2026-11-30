@@ -9,10 +9,7 @@
 }
 
 #home {
-    margin-left: 64px;
-    margin-top: 32px;
-    margin-right: 64px;
-    margin-bottom: 48px;
+    margin: 48px clamp(24px, 5vw, 96px) 64px;
 }
 
 #main {
@@ -39,8 +36,10 @@
 }
 
 #footer {
-    border-top: 1px solid #0681ba;
-    padding-top: 10px;
+    border-top: 1px solid $line;
+    padding-top: 24px;
+    color: $ink-secondary;
+    font-size: 13px;
     text-align: center
 }
 

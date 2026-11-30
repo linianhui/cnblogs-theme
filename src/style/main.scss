@@ -1,7 +1,8 @@
 .forFlow {
     position: relative;
     padding: 24px;
-    box-shadow: 0 0 2px #ccc
+    border-radius: $radius;
+    box-shadow: $shadow-img
 }
 
 #topics {
@@ -39,7 +40,7 @@
 #comments_pager_top {
     position: relative;
     text-align: right;
-    border-bottom: 1px solid #0681ba
+    border-bottom: 1px solid $line
 }
 
 .pager {
@@ -47,27 +48,29 @@
 }
 
 .feedback_area_title {
-    color: #fff;
+    color: $bg;
     font-size: 20px;
     font-weight: 700;
-    padding: 6px 12px;
+    padding: 8px 12px;
+    border-radius: $radius-sm;
     display: inline-block;
-    background-color: #0681ba;
+    background-color: $accent;
     margin-top: 16px;
 }
 
 .feedbackItem {
     margin-top: 12px;
     position: relative;
-    border-left: 1px solid #0681ba;
-    border-bottom: 1px solid #0681ba;
+    border-left: 1px solid $line;
+    border-bottom: 1px solid $line;
     padding-bottom: 7px
 }
 
 .layer {
-    padding: 6px;
-    background-color: #0681ba;
-    color: #FFF;
+    padding: 6px 10px;
+    border-radius: $radius-sm;
+    background-color: $accent;
+    color: $bg;
     display: inline-block;
     font-size: 16px;
     margin-right: 10px
@@ -77,7 +80,7 @@
 .layer:hover,
 .layer:link,
 .layer:visited {
-    color: #FFF
+    color: $bg
 }
 
 .blog_comment_body {
@@ -91,11 +94,11 @@
 }
 
 .louzhu {
-    color: #f60
+    color: $code-ink
 }
 
 .louzhu+span {
-    color: #f60
+    color: $code-ink
 }
 
 .comment_date {
@@ -105,14 +108,15 @@
 .comment_actions a,
 .comment_bury,
 .comment_digg {
-    padding: 8px 10px
+    padding: 8px 10px;
+    border-radius: $radius-sm
 }
 
 .comment_actions a:hover,
 .comment_bury:hover,
 .comment_digg:hover {
-    background-color: #0681ba;
-    color: #fff
+    background-color: $accent;
+    color: $bg
 }
 
 #comment_form {
@@ -120,43 +124,44 @@
 }
 
 #comment_nav {
-    border-bottom: 1px solid #0681ba;
+    border-bottom: 1px solid $line;
     font-size: 16px;
     margin-top: 12px;
     text-align: right
 }
 
 #comment_nav a {
-    background-color: #0681ba;
-    color: #fff;
+    background-color: $accent;
+    color: $bg;
     display: inline-block;
     margin-left: 6px;
-    padding: 6px
+    padding: 8px 12px;
+    border-radius: $radius-sm
 }
 
 #comment_nav a:hover {
-    background-color: #07628d
+    background-color: $accent-hover
 }
 
 .entrylistPosttitle,
 .postTitl2,
 .postTitle {
-    border-bottom: 1px dashed #0681ba;
+    border-bottom: 1px solid $line;
     font-size: 20px;
-    padding-bottom: 4px
+    padding: 0.45em 0
 }
 
 .entrylistItemPostDesc,
 .postDesc,
 .postDesc2 {
-    color: #999;
+    color: $ink-secondary;
     font-size: 12px;
-    margin-top: 12px;
+    margin-top: 8px;
     text-align: right
 }
 
 .entrylistDescription {
-    color: #999;
+    color: $ink-secondary;
     font-style: italic;
     text-indent: 2em;
     margin: 10px 0
@@ -187,7 +192,7 @@
     text-align: right;
     margin-top: 10px;
     font-style: italic;
-    color: #999;
+    color: $ink-secondary;
     font-size: 12px;
     
     a {

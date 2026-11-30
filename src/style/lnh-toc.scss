@@ -8,14 +8,13 @@
     z-index: 9999;
     overflow-y: auto;
     overflow-x: auto;
-    box-shadow: 0 0 4px #ccc;
+    box-shadow: $shadow-float;
+    border-radius: 0 $radius-lg $radius-lg 0;
     font-size: 14px;
     max-width: 360px;
-    padding-top: 16px;
-    background-color: #fff;
+    background-color: $bg;
     box-sizing: border-box;
-    padding-left: 8px;
-    padding-top: 16px;
+    padding: 16px 8px;
 
     &.opened{
         visibility: visible;
@@ -27,10 +26,15 @@
     }
     .item {
         display: block;
+        color: $ink-soft;
         font-size: 12px;
         white-space: nowrap;
-        padding-left: 8px;
-        padding-right: 8px;
+        margin-right: 8px;
+        padding: 6px 10px;
+        border-radius: $radius-sm;
+        &:hover {
+            color: $accent;
+        }
     }
     .item-h1 {
         line-height: 2;
@@ -50,6 +54,7 @@
         font-size: 13px;
     }
     .item.selected {
-        color: #f60 !important;
+        color: $accent !important;
+        background-color: $bg-soft;
     }
 }

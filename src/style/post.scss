@@ -25,14 +25,15 @@
         display: inline-block;
         max-width: 100%;
         width: auto;
-        margin: 10px 0;
+        margin: 12px 0 0;
         padding: 0;
         border-width: 0;
-        box-shadow: 0 0 3px #ddd;
+        border-radius: $radius;
+        box-shadow: $shadow-img;
     }
     p {
         font-size: 14px;
-        margin: 10px 0 0 0;
+        margin: 12px 0 0 0;
         text-indent: 0em;
         width: 100%;
     }
@@ -43,15 +44,17 @@
         font-size: 0;
     }
     blockquote {
-        border-left: 6px solid #eee;
-        color: #333;
+        border-left: 4px solid $accent;
+        border-radius: 0 $radius $radius 0;
+        color: $ink-soft;
+        background-color: $bg-soft;
         font-size: 12px;
         font-style: italic;
-        margin: 10px 0 10px 2em;
-        padding: 6px 12px;
+        margin: 12px 0;
+        padding: 12px 16px;
         word-break: break-all;
         p {
-            margin: 2px 0;
+            margin: 0;
             text-indent: 0;
             padding: 0;
         }
@@ -64,13 +67,27 @@
         font-weight: bold;
         font-size: 15px;
     }
+    table {
+        margin-top: 12px;
+    }
+
     table,
     tr,
     th,
     td {
-        border: 1px solid #ebeef5;
+        border: 1px solid $line;
         border-collapse: collapse;
-        padding: 2px;
+    }
+
+    th,
+    td {
+        padding: 8px 12px;
+        text-align: left;
+    }
+
+    th {
+        background-color: $bg-soft;
+        font-weight: 600;
     }
 
     .lnh-article-header-locator{

@@ -1,14 +1,23 @@
 .lnh-toolbar {
     position: fixed;
     display: inline-block;
-    right: 20px;
-    bottom: 20px;
+    right: 24px;
+    bottom: 24px;
     z-index: 8888;
     font-size: 24px;
     box-sizing: border-box;
-    background-color: #fff;
+    padding: 4px;
+    border-radius: $radius-lg;
+    background-color: rgba(255, 255, 255, 0.9);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: $shadow-float;
     a{
         display: block;
-        margin-top: 20px;
+        margin: 8px 12px;
+        color: $ink-soft;
+        &:hover {
+            color: $accent;
+        }
     }
 }

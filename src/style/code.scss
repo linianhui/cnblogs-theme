@@ -1,19 +1,23 @@
 .cnblogs_code {
-    background-color: #F9F9F9;
+    background-color: $bg-soft;
     border-width: 0;
 }
 
 div.cnblogs_code {
-    border-left: 4px solid #73dc77;
-    margin: 10px 0;
-    padding: 8px;
+    border: 1px solid $line;
+    border-left: 4px solid $accent;
+    border-radius: $radius;
+    margin: 16px 0;
+    padding: 12px 16px;
 }
 
 span.cnblogs_code {
     font-size: 12px !important;
     vertical-align: middle;
-    background-color: #efefef;
-    padding: 2px 4px;
+    background-color: $bg-muted;
+    color: $code-ink;
+    border-radius: $radius-xs;
+    padding: 2px 5px;
     margin: 0;
 }
 
